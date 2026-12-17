@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Khandeshwar Portfolio Selenium TestNG Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Khandeshwar Portfolio Custom Login and Navigation Tests(failed)" verbose="0">
+    <classes>
+      <class name="khandeshwar.KhandeshwarPortfolioTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testWindows"/>
+          <include name="setUp"/>
+          <include name="testCustomLogin"/>
+        </methods>
+      </class> <!-- khandeshwar.KhandeshwarPortfolioTest -->
+    </classes>
+  </test> <!-- Khandeshwar Portfolio Custom Login and Navigation Tests(failed) -->
+</suite> <!-- Failed suite [Khandeshwar Portfolio Selenium TestNG Suite] -->
